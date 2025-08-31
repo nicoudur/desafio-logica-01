@@ -1,6 +1,6 @@
 const {calcularDescontoPorPorcentagem,calcularDescontoPorValor} = require('../src/calculoDesconto');
 
-const resultaDoCalculoPorPorcentagem = calcularDescontoPorPorcentagem(120,97)
+const resultaDoCalculoPorPorcentagem = calcularDescontoPorPorcentagem(150,45)
 
 console.log(resultaDoCalculoPorPorcentagem)
 
